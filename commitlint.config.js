@@ -1,6 +1,6 @@
 export default {
   extends: ["@commitlint/config-conventional"],
   prompt: {
-    scopes: ["INFRA-0028"],   // Include project scopes
+    scopes: ["INFRA-0029"],   // Include project scopes
   },
 };

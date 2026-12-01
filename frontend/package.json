@@ -77,7 +77,8 @@
       "js-yaml": "4.3.2",
       "source-map-js": "1.2.2",
       "ws": "8.21.0",
-      "toml": "5.0.1"
+      "toml": "5.0.1",
+      "@hey-api/shared>cross-spawn": "7.1.2"
     }
   },
   "packageManager": "pnpm@10.33.0"
